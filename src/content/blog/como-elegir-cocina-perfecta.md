@@ -77,6 +77,6 @@ Estos precios incluyen diseño 3D, fabricación a medida, transporte e instalaci
 
 ## Siguiente paso
 
-Si estás pensando en reformar tu cocina, el primer paso es una visita de medición. En MasMöbel la hacemos sin compromiso: medimos, escuchamos tus necesidades y preparamos un diseño 3D con presupuesto detallado.
+Si estás pensando en reformar tu cocina, el primer paso es la medición en tu casa: medimos, escuchamos tus necesidades y preparamos un diseño 3D con presupuesto detallado. La medición cuesta 120 € IVA incluido y se te descuenta si nos encargas la cocina.
 
-[Solicita tu presupuesto gratuito →](/contacto)
+[Pide tu medición →](https://wa.masmoebel.es/dashboard/medicion/medir)
