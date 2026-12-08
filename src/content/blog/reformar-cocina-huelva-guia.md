@@ -100,6 +100,6 @@ En Huelva hay buenos profesionales para cada fase:
 
 ## El primer paso es fácil
 
-¿Estás pensando en reformar? Empieza por una visita de medición gratuita. Medimos, diseñamos y te damos un presupuesto cerrado sin compromiso.
+¿Estás pensando en reformar? Empieza por la medición en tu casa: medimos, diseñamos y te damos un presupuesto cerrado. La medición cuesta 120 € IVA incluido y se te descuenta si nos encargas la cocina. [Pide tu medición →](https://wa.masmoebel.es/dashboard/medicion/medir)
 
 [Contacta con nosotros →](/contacto)

@@ -79,7 +79,7 @@ Parece más cara, pero la a medida incluye servicios que la modular no:
 
 ## El proceso en MasMöbel
 
-1. **Visita gratuita**: Medimos tu cocina y escuchamos lo que necesitas.
+1. **Medición en tu casa**: medimos tu cocina y escuchamos lo que necesitas. Cuesta 120 € IVA incluido, y se te descuentan si nos encargas la cocina.
 2. **Diseño 3D**: Te presentamos un diseño realista con materiales, colores y distribución.
 3. **Presupuesto cerrado**: Sin sorpresas. El precio incluye todo.
 4. **Fabricación**: 3-4 semanas en nuestro taller.

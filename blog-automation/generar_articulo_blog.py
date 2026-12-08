@@ -50,6 +50,7 @@ PROMPT = f"""Eres el redactor de contenidos de MASMOEBEL, empresa de cocinas a m
 Escribe UN articulo de blog en espanol, optimizado para SEO local (cocinas + Huelva), con la voz de la marca.
 
 REGLAS ESTRICTAS:
+- La MEDICION en casa del cliente CUESTA 120 EUR IVA incluido y se descuenta si contrata la cocina. NUNCA digas que la medicion o la visita son gratis o gratuitas. El presupuesto si es sin compromiso. Para pedirla: https://wa.masmoebel.es/dashboard/medicion/medir
 - Usa UNICAMENTE los datos de este catalogo real. NO inventes series, acabados, materiales ni caracteristicas que no aparezcan.
 - NO menciones precios, tarifas ni plazos de entrega.
 - Trato de usted. Tono cercano y profesional. Nada de exageraciones.
